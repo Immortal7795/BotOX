@@ -1,0 +1,113 @@
+{
+  "ConditionPanel": {
+    "utanaCost": 440,
+    "holdUtura": false,
+    "uturaType": "",
+    "uturaCost": 100,
+    "ignoreInPz": false,
+    "stopHaste": false,
+    "curePosion": false,
+    "poisonCost": 20,
+    "cureCurse": false,
+    "curseCost": 80,
+    "cureBleed": false,
+    "bleedCost": 45,
+    "cureBurn": false,
+    "burnCost": 30,
+    "cureElectrify": false,
+    "electrifyCost": 22,
+    "cureParalyse": false,
+    "paralyseCost": 40,
+    "paralyseSpell": "utani hur",
+    "holdHaste": true,
+    "hasteCost": 40,
+    "hasteSpell": "utani mas hur",
+    "enabled": true,
+    "holdUtamo": true,
+    "utamoCost": 40,
+    "holdUtana": false
+  },
+  "healbot": [
+    {
+      "Cooldown": true,
+      "name": "Profile #1",
+      "MessageDelay": false,
+      "Delay": true,
+      "spellTable": [
+
+      ],
+      "itemTable": [
+
+      ],
+      "Visible": true,
+      "enabled": false,
+      "Interval": true,
+      "Conditions": true
+    },
+    {
+      "Cooldown": true,
+      "name": "Profile #2",
+      "MessageDelay": false,
+      "Delay": true,
+      "spellTable": [
+
+      ],
+      "itemTable": [
+
+      ],
+      "Visible": true,
+      "enabled": false,
+      "Interval": true,
+      "Conditions": true
+    },
+    {
+      "Cooldown": true,
+      "name": "Profile #3",
+      "MessageDelay": false,
+      "Delay": true,
+      "spellTable": [
+
+      ],
+      "itemTable": [
+
+      ],
+      "Visible": true,
+      "enabled": false,
+      "Interval": true,
+      "Conditions": true
+    },
+    {
+      "Cooldown": true,
+      "name": "Profile #4",
+      "MessageDelay": false,
+      "Delay": true,
+      "spellTable": [
+
+      ],
+      "itemTable": [
+
+      ],
+      "Visible": true,
+      "enabled": false,
+      "Interval": true,
+      "Conditions": true
+    },
+    {
+      "Cooldown": true,
+      "name": "Profile #5",
+      "MessageDelay": false,
+      "Delay": true,
+      "spellTable": [
+
+      ],
+      "itemTable": [
+
+      ],
+      "Visible": true,
+      "enabled": false,
+      "Interval": true,
+      "Conditions": true
+    }
+  ],
+  "currentHealBotProfile": 1
+}

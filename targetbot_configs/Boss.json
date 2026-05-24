@@ -1,0 +1,48 @@
+{
+  "looting": {
+    "everyItem": true,
+    "containers": [
+      {
+        "id": 21292,
+        "count": 1
+      }
+    ],
+    "items": [
+
+    ],
+    "maxDanger": 10,
+    "minCapacity": 100
+  },
+  "targeting": [
+    {
+      "dynamicLure": false,
+      "dontLoot": false,
+      "closeLure": false,
+      "regex": "^.*$",
+      "priority": 1,
+      "lureCavebot": false,
+      "lureCount": 1,
+      "name": "*",
+      "anchorRange": 3,
+      "rpSafe": false,
+      "rePositionAmount": 5,
+      "keepDistanceRange": 1,
+      "faceMonster": false,
+      "diamondArrows": false,
+      "lure": false,
+      "maxDistance": 10,
+      "closeLureAmount": 3,
+      "chase": false,
+      "avoidAttacks": false,
+      "keepDistance": false,
+      "lureMax": 3,
+      "lureDelay": 250,
+      "delayFrom": 2,
+      "dynamicLureDelay": false,
+      "danger": 1,
+      "rePosition": false,
+      "anchor": false,
+      "lureMin": 1
+    }
+  ]
+}

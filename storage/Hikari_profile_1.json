@@ -1,0 +1,498 @@
+{
+  "playerList": {
+    "highlight": false,
+    "friendList": [
+
+    ],
+    "groupMembers": true,
+    "enemyList": [
+
+    ],
+    "blackList": [
+
+    ],
+    "marks": false,
+    "outfits": false
+  },
+  "autoParty": {
+    "autoPartyList": [
+
+    ],
+    "enabled": true,
+    "leaderName": "Leader",
+    "onMove": false
+  },
+  "foodItems": [
+    {
+      "count": 1,
+      "id": 3582
+    },
+    {
+      "count": 1,
+      "id": 3577
+    },
+    {
+      "count": 1,
+      "id": 3607
+    },
+    {
+      "count": 1,
+      "id": 3585
+    },
+    {
+      "count": 1,
+      "id": 3592
+    },
+    {
+      "count": 1,
+      "id": 3600
+    },
+    {
+      "count": 1,
+      "id": 3601
+    }
+  ],
+  "BOTserver": {
+    "mwalls": [
+
+    ],
+    "outfit": false,
+    "broadcasts": true,
+    "manaInfo": true,
+    "mwallInfo": true,
+    "vocation": true
+  },
+  "selectedFish": "None",
+  "followLeader": "Name",
+  "combobot": {
+    "item": 3155,
+    "onSayEnabled": false,
+    "enabled": false,
+    "onShootEnabled": false,
+    "onCastEnabled": false,
+    "followLeaderEnabled": false,
+    "attackLeaderTargetEnabled": false,
+    "attackSpellEnabled": false,
+    "attackItemToggle": false,
+    "sayLeader": "",
+    "spell": "",
+    "castLeader": "",
+    "sayPhrase": "",
+    "serverLeader": "",
+    "commandsEnabled": true,
+    "serverEnabled": false,
+    "serverLeaderTarget": false,
+    "serverTriggers": true,
+    "attack": "",
+    "shootLeader": "",
+    "follow": ""
+  },
+  "cavebotSell": [
+    {
+      "count": 1,
+      "id": 23544
+    },
+    {
+      "count": 1,
+      "id": 3081
+    }
+  ],
+  "specialDeposit": {
+    "height": 380,
+    "items": [
+
+    ]
+  },
+  "SingleTargetText": "exori vis",
+  "fishingMode": "normal",
+  "AttackRuneId": 3155,
+  "fishingRodId": 3483,
+  "selectedPotion": "None",
+  "ingame_hotkeys": "",
+  "caveBot": {
+    "backStop": false,
+    "backOffline": false,
+    "forceRefill": false,
+    "backTrainers": false
+  },
+  "extras": {
+    "machete": 9596,
+    "separatePm": false,
+    "stake": false,
+    "oberon": true,
+    "lootDelay": 200,
+    "checkPlayer": true,
+    "talkDelay": 1000,
+    "huntRoutes": 50,
+    "suppliesControl": false,
+    "highlightTarget": true,
+    "killUnder": 1,
+    "bless": true,
+    "holdMwall": true,
+    "useAll": "space",
+    "looting": 40,
+    "holdMwHot": "F5",
+    "lootLast": true,
+    "holdWgHot": "F6",
+    "joinBot": false,
+    "nextBackpack": true,
+    "scythe": 9596,
+    "timers": true,
+    "rope": 9596,
+    "shovel": 9596,
+    "autoOpenDoors": true,
+    "reUse": false,
+    "antiKick": true,
+    "reachable": false,
+    "gotoMaxDistance": 30,
+    "pathfinding": true,
+    "title": true
+  },
+  "autoEquip": [
+    {
+      "item2": 3089,
+      "slot": 9,
+      "on": false,
+      "title": "Auto Equip",
+      "item1": 3052
+    },
+    {
+      "item2": 0,
+      "slot": 0,
+      "on": false,
+      "title": "Auto Equip",
+      "item1": 0
+    }
+  ],
+  "alarms": {
+    "damageTaken": [
+
+    ],
+    "lowHealth": {
+      "value": 20
+    },
+    "lowMana": {
+      "value": 20
+    },
+    "playerAttack": [
+
+    ],
+    "customMessage": {
+      "value": ""
+    },
+    "playerDetected": [
+
+    ],
+    "defaultMsg": [
+
+    ],
+    "creatureDetected": [
+
+    ],
+    "ignoreFriends": [
+
+    ],
+    "creatureName": {
+      "value": ""
+    },
+    "flashClient": [
+
+    ],
+    "privateMsg": [
+
+    ]
+  },
+  "moneyItems": [
+    {
+      "count": 1,
+      "id": 3031
+    },
+    {
+      "count": 1,
+      "id": 3035
+    }
+  ],
+  "checkVersion": 1778520659,
+  "pushmax": {
+    "mwallBlockId": 2128,
+    "pushMaxKey": "PageUp",
+    "enabled": true,
+    "pushDelay": 1060,
+    "pushMaxRuneId": 3188
+  },
+  "EquipperPanel": {
+    "enabled": false,
+    "bosses": [
+
+    ],
+    "rules": [
+
+    ]
+  },
+  "bossFishingRodId": 9306,
+  "spellTypeMode": "both",
+  "_macros": {
+    "": false
+  },
+  "attackMode": "spell",
+  "dropper": {
+    "capItems": [
+      {
+        "count": 1,
+        "id": 21175
+      }
+    ],
+    "enabled": false,
+    "trashItems": [
+      {
+        "count": 1,
+        "id": 283
+      },
+      {
+        "count": 1,
+        "id": 284
+      },
+      {
+        "count": 1,
+        "id": 285
+      }
+    ],
+    "useItems": [
+      {
+        "count": 1,
+        "id": 21203
+      },
+      {
+        "count": 1,
+        "id": 14758
+      }
+    ]
+  },
+  "newHealer": {
+    "conditions": {
+      "botserver": false,
+      "friends": false,
+      "guild": false,
+      "party": true,
+      "knights": true,
+      "paladins": true,
+      "druids": false,
+      "sorcerers": false
+    },
+    "priorities": [
+      {
+        "enabled": false,
+        "custom": true,
+        "name": "Custom Spell"
+      },
+      {
+        "name": "Exura Gran Sio",
+        "enabled": true,
+        "strong": true
+      },
+      {
+        "enabled": true,
+        "name": "Exura Sio",
+        "normal": true
+      },
+      {
+        "name": "Exura Gran Mas Res",
+        "enabled": true,
+        "area": true
+      },
+      {
+        "name": "Health Item",
+        "enabled": true,
+        "health": true
+      },
+      {
+        "enabled": true,
+        "name": "Mana Item",
+        "mana": true
+      }
+    ],
+    "customPlayers": [
+
+    ],
+    "settings": [
+      {
+        "value": 268,
+        "type": "HealItem",
+        "text": "Mana Item "
+      },
+      {
+        "value": 6,
+        "type": "HealScroll",
+        "text": "Item Range: "
+      },
+      {
+        "value": 3160,
+        "type": "HealItem",
+        "text": "Health Item "
+      },
+      {
+        "value": 2,
+        "type": "HealScroll",
+        "text": "Mas Res Players: "
+      },
+      {
+        "value": 80,
+        "type": "HealScroll",
+        "text": "Heal Friend at: "
+      },
+      {
+        "value": 80,
+        "type": "HealScroll",
+        "text": "Use Gran Sio at: "
+      },
+      {
+        "value": 80,
+        "type": "HealScroll",
+        "text": "Min Player HP%: "
+      },
+      {
+        "value": 50,
+        "type": "HealScroll",
+        "text": "Min Player MP%: "
+      }
+    ],
+    "enabled": false,
+    "groups": [
+
+    ],
+    "vocations": [
+
+    ]
+  },
+  "rewardContainerId": [
+    44567,
+    2859,
+    19202
+  ],
+  "rewardChestId": 19250,
+  "AOEText": "exevo gran mas vis",
+  "bossesWhitelistText": "enter boss names (e.g., pk lord thor,tristana)",
+  "bossesWhitelist": [
+    "enter boss names (e.g.",
+    "pk lord thor",
+    "tristana)"
+  ],
+  "HealText": "exura vita",
+  "selectedLeechPotion": "None",
+  "equipmentItems": [
+
+  ],
+  "LOOTpotionId": 36735,
+  "caveBotTasker": {
+    "monster": "",
+    "max": 0,
+    "inProgress": false,
+    "taskName": "",
+    "count": 0
+  },
+  "EXPpotionId": 36742,
+  "OldHeal": {
+    "Healing Spells": [
+
+    ],
+    "Healing Items": {
+      "MP": [
+        {
+          "subType": 0,
+          "min": 51,
+          "max": 90,
+          "on": false,
+          "title": "MP%",
+          "item": 3160
+        }
+      ],
+      "HP": [
+        {
+          "subType": 0,
+          "min": 51,
+          "max": 90,
+          "on": false,
+          "title": "HP%",
+          "item": 3160
+        }
+      ]
+    }
+  },
+  "lootBackpackId": 25780,
+  "renameContainers": {
+    "list": [
+      {
+        "value": "Main Backpack",
+        "min": false,
+        "enabled": true,
+        "items": [
+          3081,
+          3048
+        ],
+        "item": 9601
+      },
+      {
+        "value": "Runes",
+        "min": true,
+        "enabled": true,
+        "items": [
+          3161,
+          3180
+        ],
+        "item": 2866
+      },
+      {
+        "value": "Money",
+        "min": true,
+        "enabled": true,
+        "items": [
+          3031,
+          3035,
+          3043
+        ],
+        "item": 2871
+      },
+      {
+        "value": "Purse",
+        "min": true,
+        "enabled": true,
+        "items": [
+
+        ],
+        "item": 23396
+      }
+    ],
+    "enabled": false,
+    "height": 170,
+    "purse": true
+  },
+  "tcOxyBuffPanel": {
+    "Hikari": {
+      "vocId": 1
+    }
+  },
+  "maxOpennedContainers": 5,
+  "lootRewardDelay": 50,
+  "_configs": {
+    "targetbot_configs": {
+      "selected": "Boss",
+      "enabled": false
+    },
+    "cavebot_configs": {
+      "selected": "Amumus",
+      "enabled": false
+    }
+  },
+  "autoTradeMessage": "I'm using OTClientV8!",
+  "BotServerChannel": "3464473666763",
+  "itemsToLoot": [
+    {
+      "count": 1,
+      "id": 3031
+    },
+    {
+      "count": 1,
+      "id": 3043
+    }
+  ]
+}
